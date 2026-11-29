@@ -243,6 +243,7 @@ through, without touching the AI pipeline.
 
 - ✅ InterviewOS-native copy in setup flow, prompts, and API docs (no third-party product names)
 - ✅ Command palette → Privacy & Cookie policies; Settings keywords for data export/delete
+- ✅ Health `503 degraded` when env incomplete; empty states + auth pages link to FAQ/history; deploy docs for `OPENROUTER_API_KEY`
 - ✅ Account-deletion confirmation on home; FAQ for download/delete account
 - ✅ Health JSON includes app `version`; PWA manifest `lang` + orientation
 - ✅ `security.txt`, `humans.txt`, `docs/PRODUCT.md`, `CHANGELOG.md`
