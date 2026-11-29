@@ -106,6 +106,11 @@ export default async function InterviewsPage({
                 <Plus className="size-4" aria-hidden /> Create Interview
               </Link>
             }
+            secondaryAction={
+              <Link href="/faq" className={buttonClasses({ variant: "outline", size: "lg" })}>
+                How it works
+              </Link>
+            }
           />
         )
       ) : (
