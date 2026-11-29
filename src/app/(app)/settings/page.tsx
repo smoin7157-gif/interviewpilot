@@ -46,7 +46,7 @@ export default async function SettingsPage() {
           </div>
         </Card>
 
-        <Card className="p-6">
+        <Card id="privacy" className="scroll-mt-24 p-6">
           <h2 className="text-base font-semibold text-zinc-900">Privacy &amp; data</h2>
           <p className="mt-1 text-sm text-zinc-500">
             Download a copy of your data or permanently delete your account.
