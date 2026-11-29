@@ -128,6 +128,14 @@ export default async function HistoryPage({
                 <Mic className="size-4" aria-hidden /> Go to My Interviews
               </Link>
             }
+            secondaryAction={
+              <Link
+                href="/faq#how-does-the-ai-mock-interview-work"
+                className={buttonClasses({ variant: "outline", size: "lg" })}
+              >
+                Voice mock FAQ
+              </Link>
+            }
           />
         )
       ) : (
