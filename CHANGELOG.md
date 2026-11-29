@@ -1,5 +1,23 @@
 # Changelog
 
+## Unreleased — product polish-30 (2026-11-29)
+
+### Ops & deploy
+
+- Health endpoint returns **503 degraded** when required env vars are missing; deploy doc stresses exact `OPENROUTER_API_KEY` name.
+- Vercel env helper scripts documented in `scripts/README.md`; push script warns on blank OpenRouter key.
+
+### UX & a11y
+
+- Richer 404/error copy; mock focus errors link to practice history.
+- Command palette keywords for privacy, terms, export, and FAQ; login/signup FAQ links; empty states on interviews and history.
+- Settings `#privacy` anchor; account export note; legal footer FAQ on narrow layouts.
+- `EmptyState` heading level and labelled-by support.
+
+### SEO
+
+- `getIndexing` rules tested in `tests/seo.test.ts`; interviews/new canonical metadata.
+
 ## Unreleased — product better-10 (2026-11-26)
 
 - Workspace focus mode remembers your preference across visits.
