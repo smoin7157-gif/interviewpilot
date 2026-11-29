@@ -46,6 +46,15 @@ npm run dev            # http://localhost:3000
    ```
 5. Push and open a pull request into `main`.
 
+## Production checklist (Vercel)
+
+Before merging deploy or ops changes, confirm the live project (e.g. `interviewos-v2`) has:
+
+- `DATABASE_URL`, `AUTH_SECRET`, `OPENROUTER_API_KEY` on **Production** and **Preview**
+- `GET /api/health` returns **200** (not `503 degraded`) after deploy
+
+Never commit `.env` or API keys to the repository.
+
 ## Code conventions
 
 - TypeScript, strict where possible — avoid `any`, especially in
