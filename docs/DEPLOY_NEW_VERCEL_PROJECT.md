@@ -14,7 +14,7 @@ Use this when the old Vercel project is stuck on a bad env/build state and you w
 | --- | --- |
 | `DATABASE_URL` | Neon pooler URL, `?sslmode=require` |
 | `AUTH_SECRET` | 32+ random hex chars (`node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`) |
-| `OPENROUTER_API_KEY` | **Required in production** — boot fails without it |
+| `OPENROUTER_API_KEY` | **Exact name** (`OPENROUTER_API_KEY`, not `OPENROUTER_KEY`) — required in production; missing key → **500** on pages and **`503` degraded** on `/api/health` |
 | `APP_URL` | Set after first deploy to your `https://….vercel.app` or custom domain |
 
 Optional: `GITHUB_TOKEN`, `NEXT_PUBLIC_GA_ID`, `INDEXNOW_KEY`, verification meta tags.
