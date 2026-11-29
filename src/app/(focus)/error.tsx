@@ -39,8 +39,8 @@ export default function FocusError({
           <Button size="lg" onClick={reset}>
             <RefreshCw className="size-4" aria-hidden /> Resume
           </Button>
-          <Link href="/interviews" className={buttonClasses({ size: "lg", variant: "outline" })}>
-            Back to my interviews
+          <Link href="/history" className={buttonClasses({ size: "lg", variant: "outline" })}>
+            Mock history
           </Link>
         </div>
       </div>
