@@ -18,8 +18,8 @@ export function isSearchIndexingEnabled(
   source: Record<string, string | undefined> = process.env
 ): boolean {
   const vercelEnv = source.VERCEL_ENV;
-  if (vercelEnv && vercelEnv !== "production") return false;
-  return true;
+  if (!vercelEnv) return true;
+  return vercelEnv === "production";
 }
 
 export const PUBLIC_ROBOTS: Metadata["robots"] = {
