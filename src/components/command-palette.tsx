@@ -88,7 +88,7 @@ const COMMANDS: Command[] = [
     hint: "Spoken sessions and debriefs",
     href: "/history",
     icon: History,
-    keywords: ["mock", "voice", "debrief", "scores", "transcript"],
+    keywords: ["mock", "voice", "spoken", "debrief", "scores", "transcript", "aloud"],
   },
   {
     id: "faq",
@@ -105,6 +105,22 @@ const COMMANDS: Command[] = [
     href: "/settings",
     icon: Settings,
     keywords: ["profile", "account", "password", "name", "privacy", "export", "delete"],
+  },
+  {
+    id: "privacy-data",
+    label: "Privacy & data",
+    hint: "Download or delete your account data",
+    href: "/settings#privacy",
+    icon: Settings,
+    keywords: ["gdpr", "export", "delete account", "download", "settings"],
+  },
+  {
+    id: "terms",
+    label: "Terms of service",
+    hint: "Practice product terms",
+    href: "/terms",
+    icon: CircleHelp,
+    keywords: ["legal", "terms of use", "agreement"],
   },
   {
     id: "privacy",
