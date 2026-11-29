@@ -38,12 +38,15 @@ export default function GlobalError({
         {error.digest && (
           <p className="mt-3 text-xs text-zinc-400">Error reference: {error.digest}</p>
         )}
-        <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+        <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap">
           <Button size="lg" onClick={reset}>
             <RefreshCw className="size-4" aria-hidden /> Try again
           </Button>
           <Link href="/dashboard" className={buttonClasses({ size: "lg", variant: "outline" })}>
             Go to dashboard
+          </Link>
+          <Link href="/faq" className={buttonClasses({ size: "lg", variant: "outline" })}>
+            Help centre
           </Link>
         </div>
       </div>
