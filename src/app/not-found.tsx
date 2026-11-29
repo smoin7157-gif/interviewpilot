@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Compass } from "lucide-react";
+import { Compass, Plus } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { buttonClasses } from "@/components/ui/button";
 import { getSessionUser } from "@/lib/auth";
@@ -45,9 +45,14 @@ export default async function NotFound() {
               Help centre
             </Link>
             {user ? (
-              <Link href="/dashboard" className={buttonClasses({ size: "lg" })}>
-                Go to dashboard
-              </Link>
+              <>
+                <Link href="/dashboard" className={buttonClasses({ size: "lg" })}>
+                  Go to dashboard
+                </Link>
+                <Link href="/interviews/new" className={buttonClasses({ variant: "outline", size: "lg" })}>
+                  <Plus className="size-4" aria-hidden /> Create interview
+                </Link>
+              </>
             ) : (
               <Link href="/login" className={buttonClasses({ size: "lg" })}>
                 Log in
