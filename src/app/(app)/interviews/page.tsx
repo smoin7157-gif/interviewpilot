@@ -17,7 +17,7 @@ import { ListFilters, filterQuery, type FilterOption } from "@/components/list-f
 export const metadata: Metadata = {
   title: "My Interviews",
   description:
-    "Every interview question set you have generated, with written practice progress and links to voice mocks.",
+    "Search and filter every interview question set you have generated, with written progress and voice mock entry points.",
 };
 
 const STATUS_OPTIONS: readonly FilterOption[] = [
