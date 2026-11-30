@@ -64,7 +64,7 @@ const COMMANDS: Command[] = [
     hint: "Start a new practice session",
     href: "/interviews/new",
     icon: Plus,
-    keywords: ["new", "generate", "practice", "role", "start"],
+    keywords: ["new", "generate", "practice", "role", "start", "command", "palette", "ctrl", "keyboard", "shortcut"],
   },
   {
     id: "dashboard",
@@ -422,6 +422,7 @@ export function CommandPaletteTrigger({ variant = "sidebar" }: { variant?: "side
     <button
       type="button"
       onClick={openCommandPalette}
+      aria-label="Open command palette (Ctrl+K)"
       className="flex h-10 w-full items-center gap-2.5 rounded-full border border-zinc-200 bg-white px-3 text-sm text-zinc-500 transition-colors hover:border-zinc-300 hover:text-zinc-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
     >
       <Search className="size-4 shrink-0 text-zinc-400" aria-hidden />
