@@ -14,4 +14,8 @@ describe("isSearchIndexingEnabled", () => {
   it("allows indexing when VERCEL_ENV is unset (local / other hosts)", () => {
     assert.equal(isSearchIndexingEnabled({}), true);
   });
+
+  it("blocks indexing on Vercel development", () => {
+    assert.equal(isSearchIndexingEnabled({ VERCEL_ENV: "development" }), false);
+  });
 });

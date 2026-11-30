@@ -2,7 +2,7 @@
 
 > Practice your interview before the real one.
 
-**Live app:** [interviewos-v2.vercel.app](https://interviewos-v2.vercel.app) (Vercel project `interviewos-v2`)
+**Live app:** [interviewos-v2.vercel.app](https://interviewos-v2.vercel.app) (Vercel project `interviewos-v2`) · [health check](https://interviewos-v2.vercel.app/api/health)
 
 InterviewOS is an AI-powered interview practice platform. Tell it about the job
 you're targeting — role, experience level, company, company type, interview
@@ -25,6 +25,8 @@ Product overview for operators and contributors: [docs/PRODUCT.md](./docs/PRODUC
 
 - **⌘K command palette** — jump to any page or start a new interview from
   anywhere in the app (Ctrl+K on Windows/Linux).
+- **Skip link & progress semantics** — the signed-in shell exposes skip-to-main
+  for keyboard users; interview cards expose practiced progress to assistive tech.
 - **Dashboard momentum panel** — your practice streak, practiced/total
   questions, completed mocks and best debrief score, plus a single "next step"
   card that points at the most useful thing to do next.

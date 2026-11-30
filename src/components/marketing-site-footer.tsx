@@ -79,6 +79,9 @@ export function MarketingSiteFooter({ variant }: { variant: "auth" | "legal" }) 
             <Link href="/contact" className="font-medium text-zinc-600 transition-colors hover:text-zinc-950">
               Contact
             </Link>
+            <Link href="/faq" className="font-medium text-zinc-600 transition-colors hover:text-zinc-950">
+              FAQ
+            </Link>
             <CookieSettingsTrigger className="font-medium text-zinc-600 transition-colors hover:text-zinc-950" />
           </nav>
         )}

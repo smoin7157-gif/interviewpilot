@@ -45,6 +45,10 @@ const FAQ_GROUPS: { heading: string; items: { q: string; a: string }[] }[] = [
         q: "What roles can I practice?",
         a: "Any role you can type. Roles are freeform text, so you can practice for a Security Engineer, Frontend Engineer, Product Manager, Data Scientist, or any other title. Adding an experience level, interview type, company, and job description makes the questions more specific to what you'll actually face.",
       },
+      {
+        q: "Is there a keyboard shortcut to jump around the app?",
+        a: "Yes. After you sign in, press Ctrl+K (Windows/Linux) or ⌘K (macOS) anywhere in the app to open the command palette. From there you can jump to Dashboard, My Interviews, Mock History, Settings, Privacy & data, FAQ, or start a new interview without using the sidebar.",
+      },
     ],
   },
   {

@@ -43,6 +43,17 @@ export default async function SignupPage({
           Log in
         </Link>
       </p>
+      <p className="mt-3 text-center text-xs text-zinc-500">
+        By signing up you agree to our{" "}
+        <Link href="/terms" className="font-medium text-zinc-700 underline-offset-2 hover:underline">
+          Terms
+        </Link>{" "}
+        and{" "}
+        <Link href="/privacy" className="font-medium text-zinc-700 underline-offset-2 hover:underline">
+          Privacy policy
+        </Link>
+        .
+      </p>
     </div>
   );
 }

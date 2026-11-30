@@ -7,7 +7,7 @@ import { LEGAL_ISSUES_URL, OPERATOR_DETAILS } from "@/lib/legal/constants";
 export const metadata: Metadata = {
   title: "Contact & grievance",
   description:
-    "Operator details, grievance officer contact placeholders, and how to reach InterviewOS for privacy requests.",
+    "Operator and grievance-officer placeholders, privacy requests, and a direct link to in-app data export and deletion.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact & grievance",
@@ -73,8 +73,11 @@ export default function ContactPage() {
         <LegalSection title="Privacy and data requests">
           <p>
             Signed-in users can download or delete account data in{" "}
-            <Link href="/settings" className="font-medium text-indigo-600 underline-offset-2 hover:underline">
-              Settings
+            <Link
+              href="/settings#privacy"
+              className="font-medium text-indigo-600 underline-offset-2 hover:underline"
+            >
+              Settings → Privacy & data
             </Link>
             . Without an account, email the grievance officer above or open a GitHub issue at{" "}
             <a

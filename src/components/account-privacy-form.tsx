@@ -24,6 +24,9 @@ export function AccountPrivacyPanel({ email }: { email: string }) {
           </Link>
           .
         </p>
+        <p className="mt-2 text-xs text-zinc-400">
+          Exports stay on your device; OpenRouter keys are never included.
+        </p>
         <a
           href="/api/account/export"
           className="mt-3 inline-flex text-sm font-medium text-indigo-600 underline-offset-2 hover:underline"

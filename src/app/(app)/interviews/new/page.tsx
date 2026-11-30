@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "New Interview",
   description:
     "Tell InterviewOS about the role you are targeting—optionally add a resume, GitHub, or projects—to generate a personalized question set.",
+  alternates: { canonical: "/interviews/new" },
 };
 
 /**

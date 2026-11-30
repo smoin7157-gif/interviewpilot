@@ -89,11 +89,21 @@ export function DebriefExport({
         {debrief ? "Export this debrief" : "Export this transcript"}
       </span>
       <div role="group" aria-label="Export mock debrief" className="flex flex-wrap items-center gap-2">
-        <button type="button" onClick={() => void copy()} className={buttonClass}>
+        <button
+          type="button"
+          onClick={() => void copy()}
+          className={buttonClass}
+          aria-label="Copy debrief as Markdown"
+        >
           {copied ? <Check className="size-3.5" aria-hidden /> : <Copy className="size-3.5" aria-hidden />}
           {copied ? "Copied" : "Copy as Markdown"}
         </button>
-        <button type="button" onClick={download} className={buttonClass}>
+        <button
+          type="button"
+          onClick={download}
+          className={buttonClass}
+          aria-label="Download debrief as Markdown file"
+        >
           <Download className="size-3.5" aria-hidden />
           Download .md
         </button>

@@ -19,7 +19,7 @@ import { ListFilters, filterQuery, type FilterOption } from "@/components/list-f
 export const metadata: Metadata = {
   title: "Mock History",
   description:
-    "Every AI mock interview you have practiced aloud, with scores, debriefs, transcripts, and Markdown export.",
+    "Search mock sessions, review debrief scores, export Markdown, re-practice, or delete past spoken interviews.",
 };
 
 function statusInfo(status: string): { label: string; tone: "green" | "amber" | "zinc" | "red" } {
@@ -126,6 +126,14 @@ export default async function HistoryPage({
             action={
               <Link href="/interviews" className={buttonClasses({ size: "lg" })}>
                 <Mic className="size-4" aria-hidden /> Go to My Interviews
+              </Link>
+            }
+            secondaryAction={
+              <Link
+                href="/faq#how-does-the-ai-mock-interview-work"
+                className={buttonClasses({ variant: "outline", size: "lg" })}
+              >
+                Voice mock FAQ
               </Link>
             }
           />

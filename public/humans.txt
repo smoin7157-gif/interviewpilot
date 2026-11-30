@@ -4,5 +4,9 @@ Site: /
 Repository: https://github.com/smoin7157-gif/interviewpilot
 Site: https://interviewos-v2.vercel.app
 
+/* SITE */
+Health: https://interviewos-v2.vercel.app/api/health
+FAQ: https://interviewos-v2.vercel.app/faq
+
 /* THANKS */
 Candidates practicing honest interview prep.

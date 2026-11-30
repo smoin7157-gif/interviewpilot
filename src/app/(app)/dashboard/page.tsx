@@ -22,7 +22,14 @@ function ProgressBar({ practiced, total }: { practiced: number; total: number })
   const pct = total === 0 ? 0 : Math.round((practiced / total) * 100);
   return (
     <div className="flex items-center gap-3">
-      <div className="h-1.5 w-full max-w-40 overflow-hidden rounded-full bg-zinc-100" role="presentation">
+      <div
+        className="h-1.5 w-full max-w-40 overflow-hidden rounded-full bg-zinc-100"
+        role="progressbar"
+        aria-valuenow={pct}
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-label={`${practiced} of ${total} questions practiced`}
+      >
         <div
           className="h-full rounded-full bg-gradient-to-r from-indigo-600 to-indigo-400 transition-all duration-500"
           style={{ width: `${pct}%` }}
@@ -145,6 +152,11 @@ export default async function DashboardPage() {
             action={
               <Link href="/interviews?status=ready" className={buttonClasses({ variant: "outline", size: "sm" })}>
                 Find an interview to practice
+              </Link>
+            }
+            secondaryAction={
+              <Link href="/faq#voice-mock-interviews-debriefs" className={buttonClasses({ variant: "ghost", size: "sm" })}>
+                How voice mocks work
               </Link>
             }
           />

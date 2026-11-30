@@ -64,7 +64,7 @@ const COMMANDS: Command[] = [
     hint: "Start a new practice session",
     href: "/interviews/new",
     icon: Plus,
-    keywords: ["new", "generate", "practice", "role", "start"],
+    keywords: ["new", "generate", "practice", "role", "start", "command", "palette", "ctrl", "keyboard", "shortcut"],
   },
   {
     id: "dashboard",
@@ -88,7 +88,7 @@ const COMMANDS: Command[] = [
     hint: "Spoken sessions and debriefs",
     href: "/history",
     icon: History,
-    keywords: ["mock", "voice", "debrief", "scores", "transcript"],
+    keywords: ["mock", "voice", "spoken", "debrief", "scores", "transcript", "aloud"],
   },
   {
     id: "faq",
@@ -105,6 +105,22 @@ const COMMANDS: Command[] = [
     href: "/settings",
     icon: Settings,
     keywords: ["profile", "account", "password", "name", "privacy", "export", "delete"],
+  },
+  {
+    id: "privacy-data",
+    label: "Privacy & data",
+    hint: "Download or delete your account data",
+    href: "/settings#privacy",
+    icon: Settings,
+    keywords: ["gdpr", "export", "delete account", "download", "settings"],
+  },
+  {
+    id: "terms",
+    label: "Terms of service",
+    hint: "Practice product terms",
+    href: "/terms",
+    icon: CircleHelp,
+    keywords: ["legal", "terms of use", "agreement"],
   },
   {
     id: "privacy",
@@ -406,6 +422,7 @@ export function CommandPaletteTrigger({ variant = "sidebar" }: { variant?: "side
     <button
       type="button"
       onClick={openCommandPalette}
+      aria-label="Open command palette (Ctrl+K)"
       className="flex h-10 w-full items-center gap-2.5 rounded-full border border-zinc-200 bg-white px-3 text-sm text-zinc-500 transition-colors hover:border-zinc-300 hover:text-zinc-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
     >
       <Search className="size-4 shrink-0 text-zinc-400" aria-hidden />

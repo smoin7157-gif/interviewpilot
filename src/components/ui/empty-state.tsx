@@ -33,6 +33,8 @@ export function EmptyState({
   const large = size === "lg";
   return (
     <Card
+      role="region"
+      aria-label={title}
       className={cn(
         "flex flex-col items-center text-center",
         large ? "px-6 py-16 sm:py-20" : "px-5 py-10",

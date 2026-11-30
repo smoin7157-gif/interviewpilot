@@ -17,7 +17,7 @@ import { ListFilters, filterQuery, type FilterOption } from "@/components/list-f
 export const metadata: Metadata = {
   title: "My Interviews",
   description:
-    "Every interview question set you have generated, with written practice progress and links to voice mocks.",
+    "Search and filter every interview question set you have generated, with written progress and voice mock entry points.",
 };
 
 const STATUS_OPTIONS: readonly FilterOption[] = [
@@ -104,6 +104,11 @@ export default async function InterviewsPage({
             action={
               <Link href="/interviews/new" className={buttonClasses({ size: "lg" })}>
                 <Plus className="size-4" aria-hidden /> Create Interview
+              </Link>
+            }
+            secondaryAction={
+              <Link href="/faq" className={buttonClasses({ variant: "outline", size: "lg" })}>
+                How it works
               </Link>
             }
           />

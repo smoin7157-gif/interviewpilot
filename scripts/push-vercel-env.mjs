@@ -58,7 +58,12 @@ const targets = ["production", "preview", "development"];
 
 for (const key of KEYS) {
   const value = parsed[key]?.trim();
-  if (!value) continue;
+  if (!value) {
+    if (key === "OPENROUTER_API_KEY") {
+      console.warn("Skip OPENROUTER_API_KEY — not set in local .env");
+    }
+    continue;
+  }
   if (key === "DATABASE_URL" && /localhost|127\.0\.0\.1|prisma dev/i.test(value)) {
     console.warn(
       "Skip DATABASE_URL — local Prisma Dev URL. Add Neon pooler URL in Vercel dashboard first."

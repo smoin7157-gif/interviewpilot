@@ -20,6 +20,7 @@
 | **Mock interview** | `/mock/[id]` → turns → end → debrief | Transcript only; debrief 6 dimensions |
 | **History** | `/history`, `/history/[id]` | Own mocks only; delete/re-practice |
 | **Logout / expiry** | Settings / invalid cookie | Redirect login; no cross-user data |
+| **Deploy health** | `GET /api/health` | `200` + `readiness.configOk: true` when DB and env are wired |
 
 ---
 

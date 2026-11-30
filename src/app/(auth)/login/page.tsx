@@ -49,6 +49,11 @@ export default async function LoginPage({
           Create an account
         </Link>
       </p>
+      <p className="mt-3 text-center text-sm text-zinc-500">
+        <Link href="/faq" className="font-medium text-zinc-600 underline-offset-2 hover:text-zinc-900 hover:underline">
+          How InterviewOS works
+        </Link>
+      </p>
     </div>
   );
 }

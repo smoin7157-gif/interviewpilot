@@ -8,19 +8,26 @@ missing or not owned, `409` conflict, `422` validation).
 ## Health
 
 ### `GET /api/health` → 200 / 503
-Unauthenticated readiness probe: runs `SELECT 1` and returns `200` only when the
-database answers. Use it to confirm a deploy is wired up (a page that renders
-can still be backed by a blank `DATABASE_URL`).
+Unauthenticated readiness probe: runs `SELECT 1`, then `checkEnv()`. Returns
+`200` when the database answers **and** required env vars validate. Use it to
+confirm a deploy is wired up (a page that renders can still be backed by a bad
+`DATABASE_URL` or missing `OPENROUTER_API_KEY`).
 
 ```json
-{ "status": "ok", "database": "reachable", "latencyMs": 12, "checkedAt": "…" }
+{
+  "status": "ok",
+  "database": "reachable",
+  "latencyMs": 12,
+  "checkedAt": "…",
+  "readiness": { "configOk": true, "ai": "live" }
+}
 ```
 
-On failure it answers `503` with `{ "status": "unhealthy", "database":
-"unreachable", … }`. The body stays thin because the route is public — the real
-Prisma error is logged server-side. A missing or blank `DATABASE_URL` never
-gets this far in practice: the startup env check refuses to boot the server
-(`src/lib/env.ts`).
+On DB failure it answers `503` with `{ "status": "unhealthy", "database":
+"unreachable", … }`. When the DB is up but env is incomplete, it answers `503`
+with `{ "status": "degraded", "database": "reachable", "problems": ["…"], … }`.
+The body stays thin because the route is public — the real Prisma error is logged
+server-side.
 
 Every response is uncached (`Cache-Control: no-store`), so a monitor never sees
 a stored verdict — a cached `200` would keep reporting a dead database as

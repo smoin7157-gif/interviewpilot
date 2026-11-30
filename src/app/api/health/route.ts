@@ -71,6 +71,28 @@ export async function GET() {
   }
 
   const env = checkEnv();
+  const readiness = {
+    configOk: env.ok,
+    ai: isAiConfigured() ? "live" : "fallback",
+    ...(env.ok ? {} : { configIssueCount: env.problems.length }),
+  };
+
+  if (!env.ok) {
+    return NextResponse.json(
+      {
+        status: "degraded",
+        database: "reachable",
+        version: APP_VERSION,
+        latencyMs: Date.now() - startedAt,
+        checkedAt,
+        readiness,
+        problems: env.problems,
+        hint: "Required environment variables are missing or invalid — check server boot logs.",
+      },
+      { status: 503, headers: NO_STORE }
+    );
+  }
+
   return NextResponse.json(
     {
       status: "ok",
@@ -78,10 +100,7 @@ export async function GET() {
       version: APP_VERSION,
       latencyMs: Date.now() - startedAt,
       checkedAt,
-      readiness: {
-        configOk: env.ok,
-        ai: isAiConfigured() ? "live" : "fallback",
-      },
+      readiness,
     },
     { headers: NO_STORE }
   );
