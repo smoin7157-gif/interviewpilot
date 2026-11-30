@@ -67,7 +67,7 @@ npx vercel deploy --prod
 curl -i https://YOUR-APP.vercel.app/api/health
 ```
 
-Expect `200` with `"database": "reachable"` and `"ai": "live"` when `OPENROUTER_API_KEY` is set.
+Expect `200` with `"database": "reachable"` and `readiness.configOk: true` when `OPENROUTER_API_KEY` is set. A missing key returns `503` with `"status": "degraded"` and a `problems` list naming the variable.
 
 ## Git-connected deploys (optional)
 
