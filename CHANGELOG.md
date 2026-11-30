@@ -1,5 +1,23 @@
 # Changelog
 
+## Unreleased — product day-20 (2026-11-30)
+
+### UX & a11y
+
+- Skip link to main content in the signed-in shell; dashboard progress bars expose `progressbar` semantics.
+- FAQ entry for Ctrl+K / ⌘K command palette; dashboard mock empty state links to voice-mock FAQ.
+- Debrief export download button labelled for screen readers.
+
+### Ops & docs
+
+- Health `503 degraded` responses include `problems` from `checkEnv()`; API.md documents degraded vs unhealthy.
+- `humans.txt` / `security.txt` point at production URLs; `.env.example` shows `APP_URL` for interviewos-v2.
+- Contact page deep-links to Settings → Privacy & data; PRELAUNCH adds deploy health journey.
+
+### Metadata
+
+- Richer descriptions on My Interviews and Mock History list pages.
+
 ## Unreleased — product polish-30 (2026-11-29)
 
 ### Ops & deploy
