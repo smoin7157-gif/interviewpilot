@@ -1,7 +1,7 @@
 Contact: mailto:privacy@yourdomain.com
 Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: en
-Canonical: https://example.com/security.txt
+Canonical: https://interviewos-v2.vercel.app/security.txt
 
-# Replace contact and Canonical with your production domain after launch.
+# Replace Contact mailto with your production privacy inbox.
 # Founder: update alongside src/lib/legal/constants.ts
