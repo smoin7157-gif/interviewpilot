@@ -18,5 +18,5 @@
 
 ## Operations
 
-- Health: `GET /api/health` (database + config readiness; incomplete env → **503 degraded**)
+- Health: `GET /api/health` (database + config readiness; incomplete env → **503 degraded** with `problems[]`)
 - Deploy: Vercel + PostgreSQL; see `OPERATIONS.md`
