@@ -98,7 +98,12 @@ export function DebriefExport({
           {copied ? <Check className="size-3.5" aria-hidden /> : <Copy className="size-3.5" aria-hidden />}
           {copied ? "Copied" : "Copy as Markdown"}
         </button>
-        <button type="button" onClick={download} className={buttonClass}>
+        <button
+          type="button"
+          onClick={download}
+          className={buttonClass}
+          aria-label="Download debrief as Markdown file"
+        >
           <Download className="size-3.5" aria-hidden />
           Download .md
         </button>
