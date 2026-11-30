@@ -86,6 +86,7 @@ export async function GET() {
         latencyMs: Date.now() - startedAt,
         checkedAt,
         readiness,
+        problems: env.problems,
         hint: "Required environment variables are missing or invalid — check server boot logs.",
       },
       { status: 503, headers: NO_STORE }
