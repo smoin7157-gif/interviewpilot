@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased — product day-20-dec01 (2026-12-01)
+
+### UX & a11y
+
+- Skip links on marketing, auth, and legal layouts; clearer pagination and filter controls.
+- `EmptyState` supports `headingLevel`; dashboard and list empty states link to FAQ.
+- Cookie banner and manifest copy tightened for screen readers and install prompts.
+
+### Ops
+
+- `summarizeHealthProblems` helper powers concise degraded health hints; unit tests added.
+
 ## Unreleased — product day-20 (2026-11-30)
 
 ### UX & a11y
