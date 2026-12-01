@@ -18,10 +18,13 @@ export function EmptyState({
   action,
   secondaryAction,
   size = "lg",
+  headingLevel = "h2",
   className,
 }: {
   icon: LucideIcon;
   title: string;
+  /** Heading tag for the title — use `h3` when nested under a page `h1`. */
+  headingLevel?: "h2" | "h3";
   description?: ReactNode;
   /** Primary next step — a `Link` or `Button`. */
   action?: ReactNode;
@@ -31,6 +34,7 @@ export function EmptyState({
   className?: string;
 }) {
   const large = size === "lg";
+  const TitleTag = headingLevel;
   return (
     <Card
       role="region"
@@ -49,9 +53,9 @@ export function EmptyState({
       >
         <Icon className={large ? "size-7" : "size-5"} aria-hidden />
       </div>
-      <h2 className={cn("font-semibold text-zinc-950", large ? "mt-5 text-lg" : "mt-3 text-base")}>
+      <TitleTag className={cn("font-semibold text-zinc-950", large ? "mt-5 text-lg" : "mt-3 text-base")}>
         {title}
-      </h2>
+      </TitleTag>
       {description && (
         <p
           className={cn(
