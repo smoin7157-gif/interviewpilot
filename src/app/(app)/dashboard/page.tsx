@@ -211,12 +211,18 @@ export default async function DashboardPage() {
         {recent.length === 0 ? (
           <EmptyState
             className="mt-4"
+            headingLevel="h3"
             icon={Plus}
             title="Your interview practice starts here."
             description="Create an interview for the role you're targeting and we'll generate realistic questions for you."
             action={
               <Link href="/interviews/new" className={buttonClasses()}>
                 Create Interview
+              </Link>
+            }
+            secondaryAction={
+              <Link href="/faq#getting-started" className={buttonClasses({ variant: "ghost", size: "sm" })}>
+                Getting started FAQ
               </Link>
             }
           />

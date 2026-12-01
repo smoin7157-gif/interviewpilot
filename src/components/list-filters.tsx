@@ -101,6 +101,7 @@ export function ListFilters({
         {hasFilters && (
           <Link
             href={basePath}
+            aria-label="Clear search and status filters"
             className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] font-medium text-zinc-500 transition-colors hover:bg-zinc-100 hover:text-zinc-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
           >
             <X className="size-3.5" aria-hidden /> Clear

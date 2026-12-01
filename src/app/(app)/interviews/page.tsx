@@ -62,12 +62,14 @@ export default async function InterviewsPage({
         query={q}
         status={status}
         statusOptions={STATUS_OPTIONS}
+        searchLabel="Search my interviews"
       />
 
       {sessions.length === 0 ? (
         hasFilters ? (
           <EmptyState
             className="mt-4"
+            headingLevel="h3"
             icon={SearchX}
             title="No interviews match these filters."
             description={

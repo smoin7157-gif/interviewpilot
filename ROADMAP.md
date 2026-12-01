@@ -245,6 +245,7 @@ through, without touching the AI pipeline.
 - ✅ Command palette → Privacy & Cookie policies; Settings keywords for data export/delete
 - ✅ Health `503 degraded` when env incomplete; empty states + auth pages link to FAQ/history; deploy docs for `OPENROUTER_API_KEY`
 - ✅ Skip link + dashboard progress a11y; health `problems[]`; FAQ for ⌘K command palette (2026-11-30)
+- ✅ Public skip links, list/pagination a11y, health hint summarizer (2026-12-01)
 - ✅ Account-deletion confirmation on home; FAQ for download/delete account
 - ✅ Health JSON includes app `version`; PWA manifest `lang` + orientation
 - ✅ `security.txt`, `humans.txt`, `docs/PRODUCT.md`, `CHANGELOG.md`

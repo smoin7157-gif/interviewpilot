@@ -105,7 +105,13 @@ export function CookieConsentBanner() {
           </fieldset>
         ) : (
           <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
-            <Button type="button" size="lg" className="w-full sm:w-auto" onClick={() => persist(true)}>
+            <Button
+              type="button"
+              size="lg"
+              className="w-full sm:w-auto"
+              aria-label="Accept all cookies including analytics"
+              onClick={() => persist(true)}
+            >
               Accept all
             </Button>
             <Button
@@ -141,6 +147,7 @@ export function CookieSettingsTrigger({ className }: { className?: string }) {
     <button
       type="button"
       className={className}
+      aria-label="Change cookie settings"
       onClick={() => {
         localStorage.removeItem(COOKIE_CONSENT_STORAGE_KEY);
         window.dispatchEvent(new CustomEvent("ip:cookie-consent", { detail: null }));

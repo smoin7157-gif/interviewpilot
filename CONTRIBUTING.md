@@ -48,6 +48,8 @@ npm run dev            # http://localhost:3000
 
 ## Production checklist (Vercel)
 
+When touching layouts or public chrome, smoke-test **Tab** to the skip link and **Ctrl+K** in the signed-in shell.
+
 Before merging deploy or ops changes, confirm the live project (e.g. `interviewos-v2`) has:
 
 - `DATABASE_URL`, `AUTH_SECRET`, `OPENROUTER_API_KEY` on **Production** and **Preview**

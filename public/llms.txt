@@ -28,7 +28,7 @@ Dashboard, interviews, mock sessions, settings, and API routes require login and
 Set at deploy time via the APP_URL environment variable (public deploy: https://interviewos-v2.vercel.app).
 
 ## Operations
-GET /api/health — database ping and config readiness (503 when required env vars are missing).
+GET /api/health — database ping and config readiness (503 when required env vars are missing). Degraded responses include a `problems` array and a short `hint`.
 
 ## Contact / issues
 GitHub issues: https://github.com/smoin7157-gif/interviewpilot/issues

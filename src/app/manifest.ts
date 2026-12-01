@@ -12,7 +12,8 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "InterviewOS — Practice your interview before the real one",
     short_name: "InterviewOS",
     description:
-      "Practice realistic, role-specific interview questions with AI feedback and spoken mock interviews.",
+      "Practice realistic, role-specific interview questions with AI feedback, written scoring, and spoken mock debriefs.",
+    prefer_related_applications: false,
     id: "/",
     start_url: "/",
     scope: "/",
