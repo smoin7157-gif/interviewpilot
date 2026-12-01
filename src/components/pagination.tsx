@@ -34,6 +34,7 @@ export function Pagination({
         <Link
           href={pageHref(basePath, { cursor: newerCursor, direction: "newer" }, query)}
           rel="prev"
+          aria-label="View newer page"
           className={buttonClasses({ variant: "outline", size: "sm" })}
         >
           <ChevronLeft className="size-4" aria-hidden /> Newer
@@ -45,6 +46,7 @@ export function Pagination({
         <Link
           href={pageHref(basePath, { cursor: olderCursor, direction: "older" }, query)}
           rel="next"
+          aria-label="View older page"
           className={buttonClasses({ variant: "outline", size: "sm" })}
         >
           Older <ChevronRight className="size-4" aria-hidden />
