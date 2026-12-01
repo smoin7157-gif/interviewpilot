@@ -84,6 +84,7 @@ export default async function HistoryPage({
         status={status}
         statusOptions={STATUS_OPTIONS}
         searchLabel="Search mock history"
+        placeholder="Search by role or company…"
       />
 
       {mocks.length === 0 ? (
