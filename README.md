@@ -25,8 +25,8 @@ Product overview for operators and contributors: [docs/PRODUCT.md](./docs/PRODUC
 
 - **⌘K command palette** — jump to any page or start a new interview from
   anywhere in the app (Ctrl+K on Windows/Linux).
-- **Skip link & progress semantics** — the signed-in shell exposes skip-to-main
-  for keyboard users; interview cards expose practiced progress to assistive tech.
+- **Skip links & progress semantics** — marketing, auth, legal, and signed-in
+  shells expose skip-to-main; interview cards expose practiced progress to assistive tech.
 - **Dashboard momentum panel** — your practice streak, practiced/total
   questions, completed mocks and best debrief score, plus a single "next step"
   card that points at the most useful thing to do next.
