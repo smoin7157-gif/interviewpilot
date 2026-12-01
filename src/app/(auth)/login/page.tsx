@@ -6,7 +6,7 @@ import { safeRedirectPath } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Log in",
   description:
-    "Sign in to InterviewOS to continue interview practice, resume mock sessions, and review scored debriefs from past sessions.",
+    "Sign in to InterviewOS to continue interview practice, resume mock sessions, and review scored debriefs. New here? Read the FAQ or create a free account.",
   alternates: { canonical: "/login" },
   openGraph: {
     title: "Log in",
