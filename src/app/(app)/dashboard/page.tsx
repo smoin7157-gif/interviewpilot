@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   title: "Dashboard",
   description:
     "Your practice streak, mock interview scores, recent sessions, and the next best thing to practice.",
+  alternates: { canonical: "/dashboard" },
 };
 
 function ProgressBar({ practiced, total }: { practiced: number; total: number }) {
