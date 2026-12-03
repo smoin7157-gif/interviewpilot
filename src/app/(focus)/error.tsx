@@ -42,6 +42,12 @@ export default function FocusError({
           <Link href="/history" className={buttonClasses({ size: "lg", variant: "outline" })}>
             Mock history
           </Link>
+          <Link
+            href="/faq#how-does-the-ai-mock-interview-work"
+            className={buttonClasses({ size: "lg", variant: "ghost" })}
+          >
+            Voice mock FAQ
+          </Link>
         </div>
       </div>
     </div>
