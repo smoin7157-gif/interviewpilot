@@ -106,11 +106,12 @@ export function LandingNav({ signedIn }: { signedIn: boolean }) {
             id={MENU_ID}
             className="absolute right-0 top-full z-50 mt-2 w-56 rounded-2xl border border-zinc-200 bg-white p-1.5 shadow-[0_1px_2px_rgba(16,21,40,.06),0_24px_60px_-24px_rgba(16,21,40,.45)]"
           >
-            <ul className="space-y-0.5">
+            <ul role="menu" className="space-y-0.5">
               {SECTIONS.map((section) => (
-                <li key={section.href}>
+                <li key={section.href} role="none">
                   <Link
                     href={section.href}
+                    role="menuitem"
                     onClick={() => setOpen(false)}
                     className="block rounded-xl px-3 py-2 text-sm font-medium text-zinc-700 transition-colors hover:bg-zinc-100 hover:text-zinc-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
                   >
@@ -118,18 +119,20 @@ export function LandingNav({ signedIn }: { signedIn: boolean }) {
                   </Link>
                 </li>
               ))}
-              <li>
+              <li role="none">
                 <Link
                   href="/faq"
+                  role="menuitem"
                   onClick={() => setOpen(false)}
                   className="block rounded-xl px-3 py-2 text-sm font-medium text-zinc-700 transition-colors hover:bg-zinc-100 hover:text-zinc-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
                 >
                   FAQ
                 </Link>
               </li>
-              <li>
+              <li role="none">
                 <Link
                   href="/privacy"
+                  role="menuitem"
                   onClick={() => setOpen(false)}
                   className="block rounded-xl px-3 py-2 text-sm font-medium text-zinc-700 transition-colors hover:bg-zinc-100 hover:text-zinc-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
                 >
