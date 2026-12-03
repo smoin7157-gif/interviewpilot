@@ -8,7 +8,8 @@ import { PasswordForm, ProfileForm } from "@/components/settings-forms";
 export const metadata: Metadata = {
   title: "Settings",
   description:
-    "Manage your profile, password, download a JSON export of your data, or delete your account.",
+    "Manage your profile, password, download a JSON export of your data, or delete your account. Privacy controls at #privacy.",
+  alternates: { canonical: "/settings" },
 };
 
 export default async function SettingsPage() {
@@ -19,7 +20,7 @@ export default async function SettingsPage() {
       <PageHeader
         eyebrow="Your account"
         title="Settings"
-        description="Manage your account details."
+        description="Manage your profile and password, or jump to Privacy & data for export and deletion."
       />
 
       <div className="mt-8 space-y-6">

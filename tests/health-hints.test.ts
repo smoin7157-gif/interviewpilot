@@ -1,6 +1,12 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { summarizeHealthProblems } from "../src/lib/health-hints";
+import { HEALTH_CONFIG_FALLBACK_HINT, summarizeHealthProblems } from "../src/lib/health-hints";
+
+describe("HEALTH_CONFIG_FALLBACK_HINT", () => {
+  it("is stable operator-facing copy", () => {
+    assert.match(HEALTH_CONFIG_FALLBACK_HINT, /environment variables/i);
+  });
+});
 
 describe("summarizeHealthProblems", () => {
   it("returns null for an empty list", () => {

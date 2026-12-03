@@ -9,7 +9,7 @@ import { Skeleton } from "@/components/ui/skeleton";
  */
 export default function AppLoading() {
   return (
-    <div className="mx-auto w-full max-w-5xl px-4 py-10 sm:px-8" role="status" aria-live="polite">
+    <div className="mx-auto w-full max-w-5xl px-4 py-10 sm:px-8" role="status" aria-live="polite" aria-busy="true">
       <span className="sr-only">Loading…</span>
 
       <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">

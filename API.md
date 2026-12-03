@@ -25,7 +25,8 @@ confirm a deploy is wired up (a page that renders can still be backed by a bad
 
 On DB failure it answers `503` with `{ "status": "unhealthy", "database":
 "unreachable", … }`. When the DB is up but env is incomplete, it answers `503`
-with `{ "status": "degraded", "database": "reachable", "problems": ["…"], … }`.
+with `{ "status": "degraded", "database": "reachable", "problems": ["…"], "hint": "…", … }`
+(`hint` uses `summarizeHealthProblems()` or a shared fallback string).
 The body stays thin because the route is public — the real Prisma error is logged
 server-side.
 

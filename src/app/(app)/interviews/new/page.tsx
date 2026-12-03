@@ -6,7 +6,7 @@ import { NewInterviewFlow } from "@/components/new-interview-flow";
 export const metadata: Metadata = {
   title: "New Interview",
   description:
-    "Tell InterviewOS about the role you are targeting—optionally add a resume, GitHub, or projects—to generate a personalized question set.",
+    "Tell InterviewOS about the role you are targeting—optionally add a resume, GitHub, or projects—to generate a personalized question set. Re-run the same setup with ?from= on a past interview.",
   alternates: { canonical: "/interviews/new" },
 };
 

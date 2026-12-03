@@ -92,6 +92,10 @@ const FAQ_GROUPS: { heading: string; items: { q: string; a: string }[] }[] = [
         a: "Yes. Every completed session is saved under \"Mock History\" in the sidebar, with its score, transcript, and full debrief. You can re-practice the same interview anytime, and unfinished mock sessions resume exactly where you left off.",
       },
       {
+        q: "How do I delete a mock session?",
+        a: "Open Mock History and use the trash icon on a session row. Deletion removes the transcript and debrief permanently. Your written interview practice is separate — deleting a mock does not delete the underlying interview question set.",
+      },
+      {
         q: "Which browser should I use for voice practice?",
         a: "Chrome or Edge on desktop give the best voice-recognition experience. Safari and Firefox often lack speech recognition; the mock interview still works — you'll type answers in a text box and the session is scored the same way.",
       },

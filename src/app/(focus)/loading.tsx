@@ -10,6 +10,7 @@ export default function FocusLoading() {
       className="flex h-full items-start justify-center overflow-y-auto px-4 py-8 sm:px-6 sm:py-12"
       role="status"
       aria-live="polite"
+      aria-busy="true"
     >
       <span className="sr-only">Loading…</span>
       <div className="w-full max-w-2xl">

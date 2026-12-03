@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased — product day-20-dec03 (2026-12-03)
+
+### UX & a11y
+
+- Skip link on mock-interview focus layout; 404 skip link and metadata; `aria-busy` on route loading skeletons.
+- List empty states use `headingLevel`; session menu and landing mobile nav expose menu semantics.
+- Focus mock error links to voice FAQ; settings and dashboard canonical metadata.
+
+### Content & ops
+
+- FAQ for deleting mock sessions; shared `HEALTH_CONFIG_FALLBACK_HINT` for degraded health responses.
+
 ## Unreleased — product day-20-dec01 (2026-12-01)
 
 ### UX & a11y

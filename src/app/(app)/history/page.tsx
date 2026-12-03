@@ -91,6 +91,7 @@ export default async function HistoryPage({
         hasFilters ? (
           <EmptyState
             className="mt-4"
+            headingLevel="h3"
             icon={SearchX}
             title="No mock sessions match these filters."
             description={
@@ -109,6 +110,7 @@ export default async function HistoryPage({
           // back to the newest page rather than a dead end.
           <EmptyState
             className="mt-4"
+            headingLevel="h3"
             icon={MicVocal}
             title="This page is empty."
             description="Your mock history moved on — probably because a session was deleted."
@@ -121,6 +123,7 @@ export default async function HistoryPage({
         ) : (
           <EmptyState
             className="mt-4"
+            headingLevel="h3"
             icon={MicVocal}
             title="No mock interviews yet."
             description="Open any generated interview and hit “Practice aloud” to rehearse with the AI interviewer. Completed sessions land here with a full debrief."

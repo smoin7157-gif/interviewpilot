@@ -8,6 +8,7 @@ import { PRIVATE_ROBOTS } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Page not found",
+  description: "This InterviewOS page could not be found. Try the dashboard, help centre, or home page.",
   robots: PRIVATE_ROBOTS,
 };
 
@@ -18,6 +19,12 @@ export default async function NotFound() {
 
   return (
     <div className="flex min-h-dvh flex-col bg-[#fbfcfe]">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-indigo-700 focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"
+      >
+        Skip to main content
+      </a>
       <header className="mx-auto flex h-16 w-full max-w-5xl items-center px-6">
         <Logo href="/" />
       </header>

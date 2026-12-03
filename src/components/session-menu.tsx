@@ -75,6 +75,7 @@ export function SessionMenu({
       {open && (
         <div
           role="menu"
+          aria-label="Interview actions"
           className="absolute right-0 top-full z-20 mt-1 w-56 rounded-lg border border-zinc-200 bg-white p-1.5 shadow-lg"
         >
           {canEdit && (

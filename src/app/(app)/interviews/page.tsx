@@ -88,6 +88,7 @@ export default async function InterviewsPage({
           // requests) is not an empty account — send the user back to page one.
           <EmptyState
             className="mt-4"
+            headingLevel="h3"
             icon={ClipboardList}
             title="This page is empty."
             description="The interview list moved on — probably because a session was deleted."
@@ -100,6 +101,7 @@ export default async function InterviewsPage({
         ) : (
           <EmptyState
             className="mt-4"
+            headingLevel="h3"
             icon={ClipboardList}
             title="Your interview practice starts here."
             description="Create an interview for the role you're targeting and we'll generate realistic questions for you to practice."

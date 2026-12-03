@@ -3,7 +3,7 @@ import { isAiConfigured } from "@/lib/ai/service";
 import { prisma } from "@/lib/db";
 import { checkEnv } from "@/lib/env";
 import { APP_VERSION } from "@/lib/app-version";
-import { summarizeHealthProblems } from "@/lib/health-hints";
+import { HEALTH_CONFIG_FALLBACK_HINT, summarizeHealthProblems } from "@/lib/health-hints";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -88,9 +88,7 @@ export async function GET() {
         checkedAt,
         readiness,
         problems: env.problems,
-        hint:
-          summarizeHealthProblems(env.problems) ??
-          "Required environment variables are missing or invalid — check server boot logs.",
+        hint: summarizeHealthProblems(env.problems) ?? HEALTH_CONFIG_FALLBACK_HINT,
       },
       { status: 503, headers: NO_STORE }
     );

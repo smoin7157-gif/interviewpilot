@@ -3,6 +3,9 @@
  * Keeps deploy docs and monitors aligned without exposing secret values.
  */
 
+export const HEALTH_CONFIG_FALLBACK_HINT =
+  "Required environment variables are missing or invalid — check server boot logs.";
+
 export function summarizeHealthProblems(problems: string[] | undefined): string | null {
   if (!problems?.length) return null;
   if (problems.length === 1) return problems[0];

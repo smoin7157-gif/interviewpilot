@@ -22,6 +22,7 @@ Validated at Node startup via `src/instrumentation.ts` → `assertEnv()`. Secret
 ## Observability
 
 - **Health:** `GET /api/health` — DB reachability, latency, app `version`, AI mode (`live` vs `fallback`), and config readiness via `checkEnv()`. Returns **`503`** with `status: degraded` and a `problems` array when required env vars are missing (e.g. `OPENROUTER_API_KEY`). Unauthenticated; no PII in body.
+- **Health hints:** degraded responses set `hint` via `summarizeHealthProblems()`; fallback copy lives in `HEALTH_CONFIG_FALLBACK_HINT` (`src/lib/health-hints.ts`).
 - **Structured ops logs:** `[ops]` JSON lines from `src/lib/ops-log.ts` (operation, outcome, durationMs, optional userId). Details truncated and redacted.
 - **AI retries:** `[ai]` logs use `sanitizeAiLogMessage` (no full prompts/resumes).
 
